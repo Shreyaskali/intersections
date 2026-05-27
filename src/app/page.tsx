@@ -188,13 +188,17 @@ export default function HomePage() {
             <div className="sankey-mobile-fallback">
               {[
                 { domain: "AI / ML + Finance", career: "Quant AI Analyst" },
-                { domain: "AI / ML + Architecture", career: "FinTech ML Engineer" },
-                { domain: "Entrepreneurship + AI", career: "AI Product Manager" },
-                { domain: "Cloud + Architecture", career: "Platform Architect" },
+                { domain: "AI / ML + Investing", career: "Individual Investor" },
+                { domain: "Entrepreneurship + AI", career: "Indie Hacker" },
+                { domain: "Cloud + Entrepreneurship", career: "Tech Co-founder · CTO" },
                 { domain: "Finance + Entrepreneurship", career: "VC Analyst · Partner" },
                 { domain: "Leadership + Entrepreneurship", career: "Founder · CEO" },
-                { domain: "Finance + Leadership", career: "Strategy · Board Advisor" },
+                { domain: "Finance + Leadership", career: "Family Office Advisor" },
+                { domain: "Supply Chain + Entrepreneurship", career: "Industrialist" },
+                { domain: "Leadership + Supply Chain", career: "Supply Chain Director" },
                 { domain: "AI + Wealth Mgmt", career: "Wealth Tech Advisor" },
+                { domain: "Cloud + Architecture", career: "Platform Architect" },
+                { domain: "Finance + Leadership", career: "Strategy · Board Advisor" },
               ].map(({ domain, career }) => (
                 <div key={career} className="sankey-mobile-card">
                   <div className="sankey-mobile-domain">{domain}</div>
